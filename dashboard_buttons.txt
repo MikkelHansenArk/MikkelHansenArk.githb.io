@@ -1,0 +1,188 @@
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>ARKVEST</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_ARKVEST_All.html', this)">
+            ARKVEST: Alt
+            <div class='menu-desc'>Vis ARKVESTs samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_ARKVEST_CrossZone.html', this)">
+            ARKVEST: Ekstern
+            <div class='menu-desc'>Vis kun ARKVESTs udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Museum Vest</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumVest_All.html', this)">
+            Museum Vest: Alt
+            <div class='menu-desc'>Vis Museum Vests samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumVest_CrossZone.html', this)">
+            Museum Vest: Ekstern
+            <div class='menu-desc'>Vis kun Museum Vests udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Museum Østjylland</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumØstjylland_All.html', this)">
+            Museum Østjylland: Alt
+            <div class='menu-desc'>Vis Museum Østjyllands samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumØstjylland_CrossZone.html', this)">
+            Museum Østjylland: Ekstern
+            <div class='menu-desc'>Vis kun Museum Østjyllands udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>De Kulturhistoriske Museer i Holstebro</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_DeKulturhistoriskeMuseeriHolstebro_All.html', this)">
+            De Kulturhistoriske Museer i Holstebro: Alt
+            <div class='menu-desc'>Vis De Kulturhistoriske Museer i Holstebros samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_DeKulturhistoriskeMuseeriHolstebro_CrossZone.html', this)">
+            De Kulturhistoriske Museer i Holstebro: Ekstern
+            <div class='menu-desc'>Vis kun De Kulturhistoriske Museer i Holstebros udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Moesgård Museum</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MoesgårdMuseum_All.html', this)">
+            Moesgård Museum: Alt
+            <div class='menu-desc'>Vis Moesgård Museums samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MoesgårdMuseum_CrossZone.html', this)">
+            Moesgård Museum: Ekstern
+            <div class='menu-desc'>Vis kun Moesgård Museums udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Museum Sønderjylland</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumSønderjylland_All.html', this)">
+            Museum Sønderjylland: Alt
+            <div class='menu-desc'>Vis Museum Sønderjyllands samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumSønderjylland_CrossZone.html', this)">
+            Museum Sønderjylland: Ekstern
+            <div class='menu-desc'>Vis kun Museum Sønderjyllands udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Museum Midtjylland</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumMidtjylland_All.html', this)">
+            Museum Midtjylland: Alt
+            <div class='menu-desc'>Vis Museum Midtjyllands samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumMidtjylland_CrossZone.html', this)">
+            Museum Midtjylland: Ekstern
+            <div class='menu-desc'>Vis kun Museum Midtjyllands udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Museum Horsens</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumHorsens_All.html', this)">
+            Museum Horsens: Alt
+            <div class='menu-desc'>Vis Museum Horsenss samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumHorsens_CrossZone.html', this)">
+            Museum Horsens: Ekstern
+            <div class='menu-desc'>Vis kun Museum Horsenss udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Nordjyske Museer</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_NordjyskeMuseer_All.html', this)">
+            Nordjyske Museer: Alt
+            <div class='menu-desc'>Vis Nordjyske Museers samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_NordjyskeMuseer_CrossZone.html', this)">
+            Nordjyske Museer: Ekstern
+            <div class='menu-desc'>Vis kun Nordjyske Museers udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Museum Skanderborg</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumSkanderborg_All.html', this)">
+            Museum Skanderborg: Alt
+            <div class='menu-desc'>Vis Museum Skanderborgs samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumSkanderborg_CrossZone.html', this)">
+            Museum Skanderborg: Ekstern
+            <div class='menu-desc'>Vis kun Museum Skanderborgs udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Silkeborg Museum</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_SilkeborgMuseum_All.html', this)">
+            Silkeborg Museum: Alt
+            <div class='menu-desc'>Vis Silkeborg Museums samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Museum Salling</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumSalling_All.html', this)">
+            Museum Salling: Alt
+            <div class='menu-desc'>Vis Museum Sallings samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumSalling_CrossZone.html', this)">
+            Museum Salling: Ekstern
+            <div class='menu-desc'>Vis kun Museum Sallings udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Museum Thy</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_MuseumThy_All.html', this)">
+            Museum Thy: Alt
+            <div class='menu-desc'>Vis Museum Thys samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Vendsyssel Historiske Museum</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_VendsysselHistoriskeMuseum_All.html', this)">
+            Vendsyssel Historiske Museum: Alt
+            <div class='menu-desc'>Vis Vendsyssel Historiske Museums samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_VendsysselHistoriskeMuseum_CrossZone.html', this)">
+            Vendsyssel Historiske Museum: Ekstern
+            <div class='menu-desc'>Vis kun Vendsyssel Historiske Museums udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Vejle Museerne</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_VejleMuseerne_All.html', this)">
+            Vejle Museerne: Alt
+            <div class='menu-desc'>Vis Vejle Museernes samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_VejleMuseerne_CrossZone.html', this)">
+            Vejle Museerne: Ekstern
+            <div class='menu-desc'>Vis kun Vejle Museernes udgående referencer til andre museer.</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Vesthimmerlands Museum</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_VesthimmerlandsMuseum_All.html', this)">
+            Vesthimmerlands Museum: Alt
+            <div class='menu-desc'>Vis Vesthimmerlands Museums samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <div class='menu-title' style='margin-top: 15px; border-top: 1px solid #34495e; padding-top: 15px;'>Viborg Museum</div>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_ViborgMuseum_All.html', this)">
+            Viborg Museum: Alt
+            <div class='menu-desc'>Vis Viborg Museums samlede netværk (Inkl. interne referencer).</div>
+        </button>
+
+        <button class='menu-btn' onclick="loadMap('map_files/Map_ViborgMuseum_CrossZone.html', this)">
+            Viborg Museum: Ekstern
+            <div class='menu-desc'>Vis kun Viborg Museums udgående referencer til andre museer.</div>
+        </button>
